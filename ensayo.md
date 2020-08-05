@@ -1,0 +1,2 @@
+![](https://github.com/Jhosept-Camilo-R-A/git-ppi-Equipo8/blob/master/imagenes%20ppi/PPI%20Proyecto%20Baja%20Fidelidad_0002.png)
+![](https://github.com/Jhosept-Camilo-R-A/git-ppi-Equipo8/blob/master/imagenes%20ppi/PPI%20Proyecto%20Baja%20Fidelidad_0002.png)![](https://github.com/Jhosept-Camilo-R-A/git-ppi-Equipo8/blob/master/imagenes%20ppi/PPI%20Proyecto%20Baja%20Fidelidad_0003.png)![](https://github.com/Jhosept-Camilo-R-A/git-ppi-Equipo8/blob/master/imagenes%20ppi/PPI%20Proyecto%20Baja%20Fidelidad_0004.png)
