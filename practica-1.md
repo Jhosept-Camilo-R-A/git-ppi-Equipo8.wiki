@@ -1,1 +1,0 @@
-![](https://github.com/Jhosept-Camilo-R-A/git-ppi-Equipo8/blob/master/imagenes%20ppi/validaciones-equipo8_0001.png)
